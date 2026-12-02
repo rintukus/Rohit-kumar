@@ -1,2 +1,2 @@
-int a=1;
-float b=2;
+int a = 10;
+float b = 30;
