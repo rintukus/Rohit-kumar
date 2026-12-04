@@ -1,0 +1,8 @@
+public class text{
+    public static void main ( String args[]){
+        int a=20;
+        float b=30;
+        char name='e';
+        System.out.println("the value of a is :"+a);
+    }
+}
